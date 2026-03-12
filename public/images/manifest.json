@@ -1,0 +1,27 @@
+{
+  "hero_dashboard": {
+    "imgbb_url": "https://i.ibb.co/4n4CzXTW/hero-dashboard.png",
+    "local_path": "/images/hero-dashboard.png",
+    "filename": "hero-dashboard.png"
+  },
+  "inventory": {
+    "imgbb_url": "https://i.ibb.co/s9bLhZRJ/inventory.png",
+    "local_path": "/images/feature-inventory.png",
+    "filename": "feature-inventory.png"
+  },
+  "ordering": {
+    "imgbb_url": "https://i.ibb.co/Cs2dPfqs/ordering.png",
+    "local_path": "/images/feature-ordering.png",
+    "filename": "feature-ordering.png"
+  },
+  "cost_control": {
+    "imgbb_url": "https://i.ibb.co/k6Hv0G8H/cost-control.png",
+    "local_path": "/images/feature-cost.png",
+    "filename": "feature-cost.png"
+  },
+  "reporting": {
+    "imgbb_url": "https://i.ibb.co/0jPmnKdj/reporting.png",
+    "local_path": "/images/feature-reporting.png",
+    "filename": "feature-reporting.png"
+  }
+}

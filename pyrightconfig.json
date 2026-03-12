@@ -1,0 +1,10 @@
+{
+  "pythonVersion": "3.14",
+  "pythonPlatform": "Windows",
+  "venvPath": "C:/Python314",
+  "extraPaths": [
+    "C:/Python314/Lib/site-packages",
+    "C:/Users/tasos/AppData/Roaming/Python/Python314/site-packages"
+  ],
+  "reportMissingModuleSource": "none"
+}
